@@ -1,0 +1,141 @@
+{
+  "rooms": [
+    {
+      "name": "Deluxe Suite",
+      "type": "family",
+      "price": 299,
+      "features": [
+        "Ocean View",
+        "Balcony",
+        "King Bed",
+        "Mini Bar",
+        "WiFi"
+      ],
+      "capacity": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "Luxurious suite with stunning ocean views and premium amenities.",
+      "id": "1"
+    },
+    {
+      "name": "Standard Room",
+      "type": "economy",
+      "price": 149,
+      "features": [
+        "Queen Bed",
+        "WiFi",
+        "Air Conditioning",
+        "TV"
+      ],
+      "capacity": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "Comfortable standard room with all essential amenities.",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "Family Room",
+      "type": "family",
+      "price": 199,
+      "features": [
+        "Two Double Beds",
+        "WiFi",
+        "Kitchenette",
+        "TV",
+        "Sofa"
+      ],
+      "capacity": 4,
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "Spacious family room perfect for families with children."
+    },
+    {
+      "id": "4",
+      "name": "Presidential Suite",
+      "type": "suite",
+      "price": 599,
+      "features": [
+        "City View",
+        "Living Room",
+        "King Bed",
+        "Jacuzzi",
+        "WiFi",
+        "Butler Service"
+      ],
+      "capacity": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "The ultimate luxury experience with exclusive amenities and services."
+    },
+    {
+      "id": "5",
+      "name": "Economy Room",
+      "type": "economy",
+      "price": 99,
+      "features": [
+        "Single Bed",
+        "WiFi",
+        "Shared Bathroom"
+      ],
+      "capacity": 1,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "Budget-friendly room with basic amenities for solo travelers."
+    },
+    {
+      "id": "6",
+      "name": "Business Suite",
+      "type": "suite",
+      "price": 399,
+      "features": [
+        "Work Desk",
+        "Conference Setup",
+        "King Bed",
+        "WiFi",
+        "Printer Access"
+      ],
+      "capacity": 2,
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "Perfect for business travelers with dedicated work space."
+    },
+    {
+      "id": "fad3",
+      "name": "Deluxe Suite",
+      "type": "suite",
+      "price": 500,
+      "features": [
+        "Ocean View",
+        "Balcony",
+        "King Bed",
+        "Mini Bar",
+        "WiFi"
+      ],
+      "capacity": 5,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      "description": "desc"
+    }
+  ],
+  "reservations": [
+    {
+      "guestName": "John Doe",
+      "email": "john.doe@email.com",
+      "checkIn": "2024-01-15",
+      "checkOut": "2024-01-18",
+      "guests": 2,
+      "totalPrice": null,
+      "id": "1"
+    },
+    {
+      "guestName": "Jane Smith",
+      "email": "jane.smith@email.com",
+      "checkIn": "2024-01-20",
+      "checkOut": "2024-01-22",
+      "guests": 1,
+      "totalPrice": null,
+      "id": "2"
+    }
+  ]
+}
